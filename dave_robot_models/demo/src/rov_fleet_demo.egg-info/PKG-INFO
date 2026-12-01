@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: rov-fleet-demo
+Version: 0.1.0
+Summary: Demo of decentralized RGB/QR visual tracking for an underwater ROV fleet
+Requires-Python: >=3.10
+Requires-Dist: numpy>=1.24
+Provides-Extra: plot
+Requires-Dist: matplotlib>=3.7; extra == "plot"
+Provides-Extra: test
+Requires-Dist: pytest>=7.0; extra == "test"
