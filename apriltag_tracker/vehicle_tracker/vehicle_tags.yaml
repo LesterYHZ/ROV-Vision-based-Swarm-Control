@@ -1,0 +1,50 @@
+# REQUIRED: replace every example transform with measured/calibrated tag mounting
+# transforms. T_vehicle_tag maps a point in the tag coordinate frame into the
+# vehicle FRD body frame. Translation is meters; quaternion is [x,y,z,w].
+#
+# Tag-frame axes must match the pose convention returned by pupil_apriltags.
+# Do not use identity/zero transforms unless a tag is actually mounted at the
+# vehicle origin with aligned axes.
+
+vehicles:
+  - vehicle_id: -1
+    tags:
+      - id: 3
+        translation_m: [0.0, 0.0, 0.0]   # REPLACE
+        quaternion_xyzw: [0.0, 0.0, 0.0, 1.0]  # REPLACE
+      - id: 2
+        translation_m: [0.0, 0.0, 0.0]   # REPLACE
+        quaternion_xyzw: [0.0, 0.0, 0.0, 1.0]  # REPLACE
+
+  - vehicle_id: 0
+    tags:
+      - id: 0
+        translation_m: [0.0, 0.0, 0.0]   # REPLACE
+        quaternion_xyzw: [0.0, 0.0, 0.0, 1.0]  # REPLACE
+      - id: 1
+        translation_m: [0.0, 0.0, 0.0]   # REPLACE
+        quaternion_xyzw: [0.0, 0.0, 0.0, 1.0]  # REPLACE
+
+  - vehicle_id: 1
+    tags:
+      - id: 11
+        translation_m: [0.0, 0.0, 0.0]   # REPLACE
+        quaternion_xyzw: [0.0, 0.0, 0.0, 1.0]  # REPLACE
+      - id: 12
+        translation_m: [0.0, 0.0, 0.0]   # REPLACE
+        quaternion_xyzw: [0.0, 0.0, 0.0, 1.0]  # REPLACE
+      - id: 13
+        translation_m: [0.0, 0.0, 0.0]   # REPLACE
+        quaternion_xyzw: [0.0, 0.0, 0.0, 1.0]  # REPLACE
+
+  - vehicle_id: 2
+    tags:
+      - id: 21
+        translation_m: [0.0, 0.0, 0.0]   # REPLACE
+        quaternion_xyzw: [0.0, 0.0, 0.0, 1.0]  # REPLACE
+      - id: 22
+        translation_m: [0.0, 0.0, 0.0]   # REPLACE
+        quaternion_xyzw: [0.0, 0.0, 0.0, 1.0]  # REPLACE
+      - id: 23
+        translation_m: [0.0, 0.0, 0.0]   # REPLACE
+        quaternion_xyzw: [0.0, 0.0, 0.0, 1.0]  # REPLACE

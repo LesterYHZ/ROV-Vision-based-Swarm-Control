@@ -11,6 +11,8 @@ find_package(geometry_msgs REQUIRED)
 rosidl_generate_interfaces(${PROJECT_NAME}
     "msg/AprilTagDetection.msg"
     "msg/AprilTagDetectionArray.msg"
+    "msg/VehiclePose.msg"
+    "msg/VehiclePoseArray.msg"
     DEPENDENCIES
         std_msgs
         geometry_msgs

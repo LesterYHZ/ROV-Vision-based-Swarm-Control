@@ -29,6 +29,7 @@ setup(
 		'apriltag_rviz_visualizer = apriltag_tracker.apriltag_rviz_visualizer:main',
                 'apriltag_viewer = apriltag_tracker.apriltag_viewer:main',
                 'calibrate_camera = camera_calibration.calibrate_camera_realtime:main',
+                'vehicle_pose_estimator = vehicle_tracker.vehicle_pose_estimator:main',
 	],
     },
 )
