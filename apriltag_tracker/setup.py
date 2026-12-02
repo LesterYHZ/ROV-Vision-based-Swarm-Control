@@ -28,6 +28,7 @@ setup(
 		'apriltag_detector = apriltag_tracker.apriltag_detector:main',
 		'apriltag_rviz_visualizer = apriltag_tracker.apriltag_rviz_visualizer:main',
                 'apriltag_viewer = apriltag_tracker.apriltag_viewer:main',
+                'calibrate_camera = camera_calibration.calibrate_camera_realtime:main',
 	],
     },
 )

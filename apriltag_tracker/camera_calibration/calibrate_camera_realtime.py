@@ -293,8 +293,8 @@ def parse_args():
                         help="USB camera index when --camera usb is selected")
     parser.add_argument("--fourcc", default="MJPG",
                         help="USB camera pixel format (default: MJPG)")
-    parser.add_argument("--width", type=int, default=1280)
-    parser.add_argument("--height", type=int, default=720)
+    parser.add_argument("--width", type=int, default=640)
+    parser.add_argument("--height", type=int, default=480)
     parser.add_argument("--fps", type=int, default=30)
     parser.add_argument("--cols", type=int, default=8,
                         help="Number of INNER chessboard corners per row")
