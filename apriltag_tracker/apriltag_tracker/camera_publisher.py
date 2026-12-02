@@ -19,13 +19,14 @@ class UsbCameraPublisher(Node):
         self.declare_parameter('fourcc', 'MJPG')
         self.declare_parameter('frame_id', 'camera_optical_frame')
         self.declare_parameter('image_topic', '/camera/image_raw')
+        self.declare_parameter('flip', False)
 
         device = int(self.get_parameter('device').value)
         width = int(self.get_parameter('width').value)
         height = int(self.get_parameter('height').value)
         fps = float(self.get_parameter('fps').value)
         fourcc = self.get_parameter('fourcc').value
-
+        self.flip = bool(self.get_parameter('flip').value)
         self.frame_id = self.get_parameter('frame_id').value
         topic = self.get_parameter('image_topic').value
 
@@ -52,6 +53,9 @@ class UsbCameraPublisher(Node):
 
         # Verify that the camera can actually provide an image.
         ret, frame = self.cap.read()
+
+        if self.flip:
+            frame = cv2.flip(frame, 1)
 
         if not ret or frame is None:
             self.cap.release()
@@ -91,6 +95,9 @@ class UsbCameraPublisher(Node):
     def publish_frame(self):
 
         ret, frame = self.cap.read()
+
+        if self.flip:
+            frame = cv2.flip(frame, 1)
 
         if not ret or frame is None:
             self.get_logger().warning('USB camera frame read failed')
